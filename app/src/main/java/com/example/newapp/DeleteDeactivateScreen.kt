@@ -41,7 +41,7 @@ fun DeleteDeactivateScreen(navController: NavController) {
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Button(
-                onClick = { /* Deactivate logic */ },
+                onClick = {},
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(60.dp),
@@ -54,7 +54,7 @@ fun DeleteDeactivateScreen(navController: NavController) {
             Spacer(modifier = Modifier.height(16.dp))
 
             Button(
-                onClick = { /* Delete logic */ },
+                onClick = {},
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(60.dp),
@@ -66,3 +66,4 @@ fun DeleteDeactivateScreen(navController: NavController) {
         }
     }
 }
+/*sigma*/

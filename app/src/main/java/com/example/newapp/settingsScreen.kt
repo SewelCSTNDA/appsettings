@@ -38,7 +38,6 @@ fun SettingsScreen(navController: NavController) {
             verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.Top),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Account Button
             Button(
                 onClick = { navController.navigate("account") },
                 modifier = Modifier
@@ -50,7 +49,6 @@ fun SettingsScreen(navController: NavController) {
                 Text("Account", fontSize = 18.sp, color = Color.White)
             }
 
-            // Change Password Button
             Button(
                 onClick = { navController.navigate("change_password") },
                 modifier = Modifier
@@ -62,7 +60,6 @@ fun SettingsScreen(navController: NavController) {
                 Text("Change Password", fontSize = 18.sp, color = Color.White)
             }
 
-            // Delete/Deactivate Account Button
             Button(
                 onClick = { navController.navigate("delete_deactivate") },
                 modifier = Modifier
@@ -76,3 +73,4 @@ fun SettingsScreen(navController: NavController) {
         }
     }
 }
+/*sigma*/
